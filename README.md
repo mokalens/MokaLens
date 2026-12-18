@@ -1,16 +1,48 @@
-Website Photobooth MokaLens
+# MokaLens – Sistem Informasi Photobooth Berbasis Web
 
-<!--
-**mokalens/MokaLens** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MokaLens merupakan website photobooth yang digunakan untuk mengambil foto secara langsung melalui kamera, memilih frame foto, serta menyimpan dan mengelola hasil foto secara digital.
 
-Here are some ideas to get you started:
+## Link Aplikasi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+https://mokalens.my.id/
+
+
+## Akun Demo
+
+- **Admin:** (username dan password admin)
+- **User:** (username dan password user)
+
+## Fitur Aplikasi
+
+- **Admin:**
+  - Login ke halaman admin.
+  - Mengelola data frame foto (tambah, edit, dan hapus).
+  - Mengelola dan melihat daftar frame yang tersedia.
+  - Melihat data dan jumlah foto user.
+  - Mengelola data yang terdapat pada sistem.
+
+- **User:**
+  - Registrasi akun dan login.
+  - Mengakses dashboard user.
+  - Menggunakan fitur studio photobooth melalui kamera.
+  - Mengambil foto secara langsung menggunakan webcam.
+  - Memilih frame foto yang tersedia.
+  - Menyimpan hasil foto dalam bentuk strip.
+  - Melihat galeri foto hasil pengambilan.
+  - Mengelola profil akun.
+
+## Teknologi yang Digunakan
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- Bootstrap
+- XAMPP
+
+## Database
+
+Nama database: `mokalens`
+
+Aplikasi menggunakan MySQL sebagai tempat penyimpanan data pengguna, frame foto, dan hasil foto pelanggan.

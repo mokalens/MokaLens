@@ -9,8 +9,8 @@ https://mokalens.my.id/
 
 ## Akun Demo
 
-- **Admin:** (username dan password admin)
-- **User:** (username dan password user)
+- **Admin:** (MokaLens / mokalens)
+- **User:** (sasa / sasa1234)
 
 ## Fitur Aplikasi
 
@@ -24,10 +24,8 @@ https://mokalens.my.id/
 - **User:**
   - Registrasi akun dan login.
   - Mengakses dashboard user.
-  - Menggunakan fitur studio photobooth melalui kamera.
-  - Mengambil foto secara langsung menggunakan webcam.
+  - Mengambil foto secara langsung melalui webcam.
   - Memilih frame foto yang tersedia.
-  - Menyimpan hasil foto dalam bentuk strip.
   - Melihat galeri foto hasil pengambilan.
   - Mengelola profil akun.
 

@@ -1,0 +1,39 @@
+
+/* FONT POLY */
+@font-face {
+    font-family: 'Poly';
+    src: url('../fonts/Poly-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poly';
+    src: url('../fonts/Poly-Italic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+/* FONT UTAMA MOKALENS */
+html,
+body,
+button,
+input,
+select,
+textarea,
+.nav-link,
+.nav-item,
+.nav-sidebar,
+.brand-text,
+.card,
+.table,
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poly', serif !important;
+}
+
+/* Judul */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 400;
+}

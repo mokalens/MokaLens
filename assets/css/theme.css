@@ -1,0 +1,760 @@
+/* ==========================================
+   MOKALENS - PINK & BROWN THEME
+   Palet: Baby Pink, Blush, Vintage Rose,
+   Plum Brown, Dark Brown
+========================================== */
+
+
+/* ==========================================
+   1. VARIABEL WARNA
+========================================== */
+
+:root {
+    --baby-pink: #FBE8EF;
+    --blush-pink: #F4CEDA;
+    --dusty-pink: #E9AFC1;
+    --vintage-rose: #C98798;
+    --plum-brown: #80515D;
+    --dark-brown: #49352F;
+    --white: #FFFFFF;
+    --muted-brown: #8D737B;
+}
+
+
+/* ==========================================
+   2. DASAR HALAMAN
+========================================== */
+
+html,
+body {
+    background-color: var(--baby-pink);
+    color: var(--dark-brown);
+}
+.app-main,
+.content-wrapper {
+    background-color: var(--baby-pink) !important;
+}
+
+
+/* ==========================================
+   3. SIDEBAR
+========================================== */
+
+.app-sidebar {
+    background-color: var(--dark-brown) !important;
+    border-right: 1px solid var(--dark-brown) !important;
+}
+.sidebar-brand {
+    background-color: var(--dark-brown) !important;
+    border-bottom: 1px solid rgba(255,255,255,.12) !important;
+}
+.sidebar-brand .brand-link,
+.sidebar-brand .brand-text,
+.sidebar-brand i {
+    color: var(--white) !important;
+}
+.app-sidebar .nav-link {
+    color: var(--blush-pink) !important;
+    border-radius: 10px;
+    margin: 4px 10px;
+}
+.app-sidebar .nav-link:hover {
+    background-color: var(--plum-brown) !important;
+    color: var(--white) !important;
+}
+.app-sidebar .nav-link.active {
+    background-color: var(--vintage-rose) !important;
+    color: var(--white) !important;
+}
+.app-sidebar .nav-icon {
+    color: inherit !important;
+}
+
+
+/* ==========================================
+   4. NAVBAR DAN FOOTER
+========================================== */
+.app-header {
+    background-color: var(--white) !important;
+    border-bottom: 1px solid var(--blush-pink) !important;
+}
+.app-header .nav-link,
+.app-header .navbar-nav .nav-link {
+    color: var(--dark-brown) !important;
+}
+.app-footer {
+    background-color: var(--white) !important;
+    color: var(--muted-brown) !important;
+    border-top: 1px solid var(--blush-pink) !important;
+}
+
+
+/* ==========================================
+   5. DROPDOWN
+========================================== */
+
+.dropdown-menu {
+    border: 1px solid var(--blush-pink) !important;
+    border-radius: 12px !important;
+}
+.user-header {
+    background-color: var(--plum-brown) !important;
+    color: var(--white) !important;
+}
+
+
+/* ==========================================
+   6. CARD DAN PANEL
+========================================== */
+
+.card,
+.stat-card,
+.feature-card {
+    background-color: var(--white) !important;
+    border: 1px solid var(--blush-pink) !important;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(89, 57, 67, .07);
+}
+.card-header {
+    background-color: var(--blush-pink) !important;
+    color: var(--dark-brown) !important;
+    border-bottom: 1px solid var(--blush-pink) !important;
+}
+.card-title,
+.feature-card h4,
+.feature-card h5,
+.section-heading h3 {
+    color: var(--dark-brown) !important;
+}
+.card-body {
+    color: var(--dark-brown) !important;
+}
+.card-body p,
+.card-body small.text-muted {
+    color: var(--plum-brown) !important;
+    opacity: 1 !important;
+}
+
+
+/* ==========================================
+   7. TOMBOL
+========================================== */
+
+/* Tombol utama */
+.btn-primary,
+.btn-pink,
+.btn-start,
+.auth-button {
+    background-color: var(--plum-brown) !important;
+    border-color: var(--plum-brown) !important;
+    color: var(--white) !important;
+}
+.btn-primary:hover,
+.btn-pink:hover,
+.btn-start:hover,
+.auth-button:hover {
+    background-color: var(--dark-brown) !important;
+    border-color: var(--dark-brown) !important;
+    color: var(--white) !important;
+}
+/* Tombol sekunder */
+.btn-secondary {
+    background-color: var(--vintage-rose) !important;
+    border-color: var(--vintage-rose) !important;
+    color: var(--white) !important;
+}
+/* Tombol outline */
+.btn-outline-secondary {
+    color: var(--plum-brown) !important;
+    border-color: var(--vintage-rose) !important;
+}
+.btn-outline-secondary:hover {
+    background-color: var(--plum-brown) !important;
+    color: var(--white) !important;
+}
+/* Tombol Edit */
+.btn-warning,
+.btn-edit {
+    background-color: var(--vintage-rose) !important;
+    border-color: var(--vintage-rose) !important;
+    color: var(--white) !important;
+}
+.btn-warning:hover,
+.btn-edit:hover {
+    background-color: var(--plum-brown) !important;
+    border-color: var(--plum-brown) !important;
+    color: var(--white) !important;
+}
+/* Tombol Hapus */
+.btn-danger,
+.btn-delete {
+    background-color: var(--plum-brown) !important;
+    border-color: var(--plum-brown) !important;
+    color: var(--white) !important;
+}
+.btn-danger:hover,
+.btn-delete:hover {
+    background-color: var(--dark-brown) !important;
+    border-color: var(--dark-brown) !important;
+    color: var(--white) !important;
+}
+/* Bentuk dan animasi tombol Edit dan Hapus */
+.btn-warning,
+.btn-edit,
+.btn-danger,
+.btn-delete {
+    border-radius: 20px !important;
+    transition: 0.3s ease;
+}
+
+
+/* ==========================================
+   8. FORM DAN INPUT
+========================================== */
+
+.form-control,
+.form-select,
+input,
+select,
+textarea {
+    border-color: var(--blush-pink);
+}
+.form-control:focus,
+.form-select:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--vintage-rose) !important;
+    box-shadow: 0 0 0 .15rem rgba(201, 135, 152, .20) !important;
+}
+
+/* ==========================================
+   9. TABEL
+========================================== */
+
+.table {
+    color: var(--dark-brown);
+}
+.table thead th {
+    background-color: var(--blush-pink) !important;
+    color: var(--dark-brown) !important;
+    border-color: var(--blush-pink) !important;
+}
+.table tbody tr:hover {
+    background-color: var(--baby-pink) !important;
+}
+
+/* ==========================================
+   10. DASHBOARD PELANGGAN
+========================================== */
+
+/* Kotak sambutan */
+.welcome-card {
+    background: linear-gradient(
+        120deg,
+        var(--blush-pink),
+        var(--dusty-pink)
+    ) !important;
+    color: var(--dark-brown) !important;
+}
+/* Judul sambutan */
+.welcome-card h1,
+.welcome-card h2,
+.welcome-card h3 {
+    color: var(--vintage-rose) !important;
+    font-weight: bold !important;
+    text-shadow: 1px 1px 2px rgba(128, 81, 93, .12);
+}
+/* Deskripsi sambutan */
+.welcome-card p {
+    color: var(--plum-brown) !important;
+    opacity: 1 !important;
+}
+/* Judul dan tautan fitur */
+.welcome-label,
+.stat-card h3,
+.feature-link,
+.feature-card a {
+    color: var(--plum-brown) !important;
+}
+/* Deskripsi statistik dan fitur */
+.stat-card p,
+.feature-card p,
+.section-heading p {
+    color: var(--plum-brown) !important;
+    opacity: 1 !important;
+}
+/* Ikon pink */
+.stat-icon.pink,
+.feature-icon {
+    background-color: var(--blush-pink) !important;
+    color: var(--plum-brown) !important;
+}
+/* Ikon purple */
+.stat-icon.purple,
+.feature-icon.purple-bg {
+    background-color: #EADDE3 !important;
+    color: var(--plum-brown) !important;
+}
+/* Ikon peach */
+.stat-icon.peach {
+    background-color: var(--baby-pink) !important;
+    color: var(--vintage-rose) !important;
+}
+
+/* ==========================================
+   11. DASHBOARD ADMIN
+========================================== */
+
+/* Judul dashboard */
+.content-header h1,
+.content-header h2 {
+    color: var(--plum-brown) !important;
+}
+/* Deskripsi dashboard */
+.content-header p,
+.content-header .text-muted,
+.app-main .container-fluid > .mb-4 > p.text-muted {
+    color: var(--plum-brown) !important;
+    opacity: 1 !important;
+}
+
+/* ==========================================
+   12. HALAMAN KELOLA FRAME
+========================================== */
+
+/* Judul Kelola Frame */
+.frame-title {
+    color: var(--plum-brown) !important;
+}
+/* Deskripsi halaman */
+.frame-header p.text-muted,
+.frame-content p.text-muted {
+    color: var(--plum-brown) !important;
+    opacity: 1 !important;
+}
+/* Tulisan Total Frame */
+.card-body small.text-muted {
+    color: var(--plum-brown) !important;
+    opacity: 1 !important;
+}
+/* Status Aktif */
+.status-aktif,
+.badge-success,
+.badge.bg-success,
+.bg-success {
+    background-color: var(--blush-pink) !important;
+    color: var(--dark-brown) !important;
+    border: 1px solid var(--dusty-pink) !important;
+}
+/* Status Nonaktif */
+.status-nonaktif {
+    background-color: #EADDE3 !important;
+    color: var(--dark-brown) !important;
+    border: 1px solid var(--vintage-rose) !important;
+}
+
+/* ==========================================
+   13. LINK UMUM
+========================================== */
+
+a {
+    color: var(--vintage-rose);
+}
+a:hover {
+    color: var(--dark-brown);
+}
+
+/* ==========================================
+   14. PESAN STATUS
+========================================== */
+
+.alert-success,
+.badge-success {
+    background-color: var(--blush-pink) !important;
+    border-color: var(--dusty-pink) !important;
+    color: var(--dark-brown) !important;
+}
+
+/* ==========================================
+   15. HALAMAN LOGIN DAN REGISTER
+========================================== */
+
+.auth-container {
+    background-color: var(--white) !important;
+    box-shadow: 0 10px 30px rgba(89, 57, 67, .14) !important;
+}
+.auth-container h2 {
+    color: var(--plum-brown) !important;
+}
+.auth-container .subtitle,
+.auth-container .form-group label,
+.auth-container .register-link,
+.auth-container .auth-footer {
+    color: var(--muted-brown) !important;
+}
+.auth-container .form-group input {
+    border-color: var(--blush-pink) !important;
+}
+.auth-container .form-group input:focus {
+    border-color: var(--vintage-rose) !important;
+}
+.auth-container .register-link a,
+.auth-container .auth-footer a {
+    color: var(--vintage-rose) !important;
+}
+.auth-container .error,
+.auth-container .error-message {
+    background-color: var(--baby-pink) !important;
+    color: var(--dark-brown) !important;
+}
+
+/* =====================================
+   CARD STATISTIK BISA DIKLIK
+===================================== */
+
+.stat-link {
+    display: block;
+    text-decoration: none !important;
+    color: inherit !important;
+}
+.stat-clickable {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.stat-clickable:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(128, 81, 93, 0.18) !important;
+    border-color: #C98798 !important;
+}
+.stat-clickable h2 {
+    color: #49352F !important;
+}
+.stat-clickable p {
+    color: #80515D !important;
+}
+
+/* =================================
+   TABEL DATA PELANGGAN & FOTO
+================================= */
+
+/* Warna isi tabel */
+.app-main .table {
+    --bs-table-bg: #FFFFFF;
+    --bs-table-color: #49352F;
+    --bs-table-border-color: #F4CEDA;
+    --bs-table-hover-bg: #FBE8EF;
+    --bs-table-hover-color: #49352F;
+    background-color: #FFFFFF !important;
+    color: #49352F !important;
+}
+/* Baris tabel */
+.app-main .table tbody tr {
+    background-color: #FFFFFF !important;
+}
+/* Sel tabel */
+.app-main .table tbody td {
+    background-color: #FFFFFF !important;
+    color: #49352F !important;
+    border-color: #F4CEDA !important;
+}
+/* Efek ketika kursor diarahkan ke baris */
+.app-main .table tbody tr:hover td {
+    background-color: #FBE8EF !important;
+    color: #49352F !important;
+}
+/* Header tabel */
+.app-main .table thead th {
+    background-color: #F4CEDA !important;
+    color: #49352F !important;
+    border-color: #E9AFC1 !important;
+}
+/* KARTU STATISTIK PELANGGAN */
+.customer-stat-link {
+    display: block;
+    text-decoration: none !important;
+    color: inherit !important;
+}
+.customer-stat-card {
+    background: #FFFFFF !important;
+    border: 1px solid #F4CEDA !important;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.customer-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(128, 81, 93, 0.18) !important;
+    border-color: #C98798 !important;
+}
+.customer-stat-card p {
+    color: #80515D !important;
+}
+.customer-stat-card h2 {
+    color: #80515D !important;
+}
+/* ICON STATISTIK */
+.stat-icon {
+    width: 78px;
+    height: 78px;
+    border-radius: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    flex-shrink: 0;
+}
+.stat-icon.pink {
+    background: #F4CEDA;
+    color: #80515D;
+}
+.stat-icon.mauve {
+    background: #E9AFC1;
+    color: #80515D;
+}
+.stat-icon.blush {
+    background: #FBE8EF;
+    color: #C98798;
+}
+/* TULISAN PILIH FITUR */
+.feature-subtitle {
+    color: #80515D !important;
+    opacity: 1 !important;
+}
+
+
+
+/* ==========================================
+   PERBAIKAN DASHBOARD PELANGGAN MOKALENS
+========================================== */
+
+/* Welcome Card */
+.app-main .welcome-card {
+    width: 100%;
+    padding: 30px !important;
+    margin-bottom: 25px;
+    border-radius: 18px !important;
+    background: linear-gradient(
+        120deg,
+        #F4CEDA,
+        #E9AFC1
+    ) !important;
+    box-sizing: border-box;
+}
+
+.welcome-content {
+    width: 100%;
+}
+
+.welcome-content h2 {
+    color: #80515D !important;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.welcome-content p {
+    color: #80515D !important;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Welcome Button */
+.btn-start {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px !important;
+    border-radius: 25px !important;
+    background: #80515D !important;
+    color: #FFFFFF !important;
+    text-decoration: none !important;
+    transition: .3s ease;
+}
+
+.btn-start:hover {
+    background: #49352F !important;
+    color: #FFFFFF !important;
+}
+
+/* Statistics Card */
+.customer-stat-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none !important;
+}
+
+.customer-stat-card {
+    width: 100%;
+    height: 100%;
+    background: #FFFFFF !important;
+    border: 1px solid #F4CEDA !important;
+    border-radius: 18px !important;
+    transition: .3s ease;
+}
+
+.customer-stat-card .card-body {
+    padding: 25px !important;
+}
+
+.customer-stat-card p {
+    color: #80515D !important;
+    font-size: 15px;
+}
+
+.customer-stat-card h2 {
+    color: #80515D !important;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.customer-stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(128, 81, 93, .15) !important;
+}
+
+/* Statistics Icons */
+.stat-icon {
+    width: 78px !important;
+    height: 78px !important;
+    min-width: 78px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    border-radius: 20px !important;
+    font-size: 28px;
+}
+
+.stat-icon.pink {
+    background: #F4CEDA !important;
+    color: #80515D !important;
+}
+
+.stat-icon.mauve {
+    background: #E9AFC1 !important;
+    color: #80515D !important;
+}
+
+.stat-icon.blush {
+    background: #FBE8EF !important;
+    color: #C98798 !important;
+}
+
+/* Explore Section */
+.app-main h4 {
+    color: #49352F !important;
+}
+
+.feature-subtitle {
+    color: #80515D !important;
+    margin-bottom: 20px;
+}
+
+/* Feature Card */
+.app-main .feature-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    width: 100%;
+    height: 100%;
+    min-height: 230px;
+    padding: 25px !important;
+    box-sizing: border-box;
+    background: #FFFFFF !important;
+    border: 1px solid #F4CEDA !important;
+    border-radius: 18px !important;
+    box-shadow: 0 4px 14px rgba(73, 53, 47, .07);
+    transition: .3s ease;
+}
+
+.app-main .feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(128, 81, 93, .13);
+}
+
+/* Feature Icon - Important Fix */
+.app-main .feature-card .feature-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 55px !important;
+    min-width: 55px !important;
+    max-width: 55px !important;
+
+    height: 55px !important;
+    min-height: 55px !important;
+    max-height: 55px !important;
+
+    flex: 0 0 55px !important;
+    align-self: flex-start !important;
+
+    margin: 0 0 16px 0 !important;
+    padding: 0 !important;
+
+    border-radius: 15px !important;
+    background: #F4CEDA !important;
+    color: #80515D !important;
+    font-size: 23px;
+}
+
+/* Feature Heading */
+.app-main .feature-card h5 {
+    width: 100%;
+    color: #49352F !important;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0 0 12px 0 !important;
+}
+
+/* Feature Description */
+.app-main .feature-card p {
+    width: 100%;
+    color: #80515D !important;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Feature Link */
+.app-main .feature-card .feature-link {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    color: #80515D !important;
+    font-weight: 600;
+    text-decoration: none !important;
+}
+
+.app-main .feature-card .feature-link:hover {
+    color: #C98798 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .app-main .welcome-card {
+        padding: 22px !important;
+    }
+
+    .welcome-content h2 {
+        font-size: 24px;
+    }
+
+    .customer-stat-card .card-body {
+        padding: 18px !important;
+    }
+
+    .stat-icon {
+        width: 60px !important;
+        min-width: 60px !important;
+        height: 60px !important;
+        min-height: 60px !important;
+    }
+
+    .app-main .feature-card {
+        min-height: auto;
+        padding: 20px !important;
+    }
+}

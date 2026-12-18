@@ -141,7 +141,7 @@ if (!in_array($page, $allowedPages, true)) {
                         <a href="index.php?page=frames"
                            class="nav-link <?= $page === 'frames' ? 'active' : '' ?>">
                             <i class="nav-icon bi bi-images"></i>
-                            <p>Kelola Frame</p>
+                            <p>Manage Frames</p>
                         </a>
                     </li>
                     <li class="nav-item">
